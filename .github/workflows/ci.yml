@@ -42,7 +42,7 @@ jobs:
             --junitxml=artifacts/test-results/junit.xml
       - name: Publish test evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: qa-evidence-${{ github.run_number }}
           path: artifacts/test-results/
