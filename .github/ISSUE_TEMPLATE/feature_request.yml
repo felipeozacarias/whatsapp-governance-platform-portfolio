@@ -1,0 +1,23 @@
+name: Feature request
+description: Propor evolução funcional ou técnica
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    attributes:
+      label: Problema
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Solução proposta
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Critérios de aceite
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Riscos e dependências

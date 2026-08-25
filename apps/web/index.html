@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WhatsApp Governance Platform — POC</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">POC 0.1.0 · dados fictícios</p>
+      <h1>Central de acompanhamento</h1>
+      <p class="subtitle">Recrutamento, jurídico e fiscal/contábil em uma visão auditável.</p>
+    </div>
+    <span id="health" class="status">Verificando API…</span>
+  </header>
+
+  <main>
+    <section class="cards" aria-label="Indicadores">
+      <article class="card"><span>Contatos</span><strong id="contacts">–</strong></article>
+      <article class="card"><span>Conversas</span><strong id="conversations">–</strong></article>
+      <article class="card"><span>Mensagens</span><strong id="messages">–</strong></article>
+      <article class="card"><span>Assuntos ativos</span><strong id="subjects">–</strong></article>
+      <article class="card warning"><span>Alta prioridade</span><strong id="high-priority">–</strong></article>
+    </section>
+
+    <section class="grid">
+      <article class="panel wide">
+        <div class="panel-header">
+          <div>
+            <p class="eyebrow">Fila operacional</p>
+            <h2>Assuntos ativos</h2>
+          </div>
+          <button id="refresh" type="button">Atualizar</button>
+        </div>
+        <div id="subject-list" class="list" aria-live="polite"></div>
+      </article>
+
+      <article class="panel">
+        <p class="eyebrow">Domínios</p>
+        <h2>Distribuição</h2>
+        <div id="domains" class="domain-list"></div>
+      </article>
+
+      <article class="panel">
+        <p class="eyebrow">Governança</p>
+        <h2>Regras desta fase</h2>
+        <ul class="rules">
+          <li>Nenhuma integração real com WhatsApp.</li>
+          <li>Nenhum envio automático.</li>
+          <li>Somente dados fictícios.</li>
+          <li>Banco SQLite como fonte oficial.</li>
+          <li>Criações registradas na auditoria.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <a href="/docs">Abrir documentação da API</a>
+  </footer>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

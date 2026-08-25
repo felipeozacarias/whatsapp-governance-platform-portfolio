@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatsapp-governance-platform"
+version = "0.2.0"
+description = "POC foundation for a governed WhatsApp conversation and follow-up platform"
+readme = "README.md"
+requires-python = ">=3.13"
+license = {text = "MIT"}
+authors = [{name = "Felipe Zacarias"}]
+dependencies = [
+  "fastapi==0.128.2",
+  "uvicorn[standard]==0.48.0",
+  "sqlalchemy==2.0.50",
+  "alembic==1.18.4",
+  "pydantic==2.13.4",
+  "pydantic-settings==2.14.1",
+  "httpx>=0.28,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=9,<10",
+  "pytest-cov>=7,<8",
+  "ruff>=0.12,<1.0",
+  "mypy>=1.17,<2.0",
+  "bandit>=1.8,<2.0",
+  "playwright==1.61.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["apps*", "connectors*"]
+
+[tool.pytest.ini_options]
+addopts = "-q --cov=apps.api.app --cov-report=term-missing"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+omit = ["*/__init__.py"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+plugins = ["pydantic.mypy"]

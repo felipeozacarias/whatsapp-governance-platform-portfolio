@@ -1,0 +1,30 @@
+name: Bug report
+description: Registrar falha reproduzível com dados fictícios
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: textarea
+    attributes:
+      label: Comportamento observado
+      description: Não inclua dados reais, credenciais ou mensagens privadas.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Passos para reproduzir
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Severidade
+      options: ["Baixa", "Média", "Alta", "Crítica"]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Evidências sanitizadas

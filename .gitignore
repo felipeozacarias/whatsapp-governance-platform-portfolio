@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local data and runtime state
+*.sqlite
+*.sqlite3
+*.db
+data/
+logs/
+*.log
+playwright/.auth/
+playwright-report/
+test-results/
+
+# Generated artifacts and private reports
+artifacts/
+RELATORIO_EXECUCAO_FASE_1.md
+*.zip
+
+# Frontend / build output
+node_modules/
+dist/
+build/
+
+# Secrets and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

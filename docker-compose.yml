@@ -1,0 +1,14 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      APP_ENV: development
+      DATABASE_URL: sqlite:////code/data/whatsapp_governance.db
+      SEED_DEMO_DATA: "true"
+    volumes:
+      - whatsapp_data:/code/data
+
+volumes:
+  whatsapp_data:
